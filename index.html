@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mori Studio | Graphic Designer</title>
+    <meta
+      name="description"
+      content="Personal portfolio website for a graphic designer with services, pricing, contact details, and English/Japanese language support."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Mori Studio home">
+        <img class="brand-logo" src="logo.png" alt="Mori Studio logo" />
+        <span>Mori Studio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="https://www.behance.net/nuriddiakbaraliev" target="_blank" rel="noreferrer" data-i18n="navPortfolio">Portfolio</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#pricing" data-i18n="navPricing">Pricing</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="language-switch" aria-label="Language selector">
+        <button class="language-option is-active" type="button" data-lang="en">EN</button>
+        <button class="language-option" type="button" data-lang="ja">日本語</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Graphic design for brands that need to feel clear, confident, and memorable.</p>
+          <h1 data-i18n="heroTitle">Visual identity, social graphics, and print design with a calm strategic edge.</h1>
+          <p class="hero-text" data-i18n="heroText">
+            I help small businesses, creators, and boutique teams turn rough ideas into polished visuals across logos,
+            campaigns, menus, packaging, and social media.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact" data-i18n="heroCta">Start a project</a>
+            <a class="button secondary" href="#pricing" data-i18n="heroSecondary">View prices</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Design studio collage">
+          <img src="assets/studio-collage.svg" alt="Colorful graphic design collage with poster, palette, and layout cards" />
+        </div>
+      </section>
+
+      <section class="section intro-band" aria-label="Studio highlights">
+        <div class="metric">
+          <strong>48h</strong>
+          <span data-i18n="metricOne">first concept for selected packages</span>
+        </div>
+        <div class="metric">
+          <strong>3+</strong>
+          <span data-i18n="metricTwo">visual directions for brand projects</span>
+        </div>
+        <div class="metric">
+          <strong>JP/EN</strong>
+          <span data-i18n="metricThree">bilingual project communication</span>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="workEyebrow">Selected work style</p>
+          <h2 data-i18n="workTitle">Clean systems, expressive details, and layouts that sell the idea quickly.</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card accent-red">
+            <span data-i18n="workOneTag">Brand Identity</span>
+            <h3 data-i18n="workOneTitle">Cafe launch identity</h3>
+            <p data-i18n="workOneText">Logo, menu, loyalty card, and Instagram launch templates.</p>
+          </article>
+          <article class="work-card accent-green">
+            <span data-i18n="workTwoTag">Social Media</span>
+            <h3 data-i18n="workTwoTitle">Monthly campaign kit</h3>
+            <p data-i18n="workTwoText">Reusable visual templates for reels covers, carousels, and ads.</p>
+          </article>
+          <article class="work-card accent-blue">
+            <span data-i18n="workThreeTag">Print Design</span>
+            <h3 data-i18n="workThreeTitle">Event poster series</h3>
+            <p data-i18n="workThreeText">Bold posters, flyers, and signage built for quick recognition.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="servicesEyebrow">Services</p>
+          <h2 data-i18n="servicesTitle">Design support from one-off graphics to full visual systems.</h2>
+        </div>
+
+        <div class="service-list">
+          <article class="service-item">
+            <div class="service-icon" aria-hidden="true">01</div>
+            <div>
+              <h3 data-i18n="serviceOneTitle">Logo and brand identity</h3>
+              <p data-i18n="serviceOneText">Logo concepts, color palette, typography, brand mini-guide, and everyday usage files.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <div class="service-icon" aria-hidden="true">02</div>
+            <div>
+              <h3 data-i18n="serviceTwoTitle">Social media design</h3>
+              <p data-i18n="serviceTwoText">Instagram posts, carousel layouts, story templates, thumbnail systems, and ad creatives.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <div class="service-icon" aria-hidden="true">03</div>
+            <div>
+              <h3 data-i18n="serviceThreeTitle">Print and packaging</h3>
+              <p data-i18n="serviceThreeText">Flyers, posters, business cards, menus, labels, package mockups, and print-ready files.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="pricingEyebrow">Pricing</p>
+          <h2 data-i18n="pricingTitle">Simple starting prices. Final quotes depend on scope and timeline.</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3 data-i18n="priceOneTitle">Starter Graphic</h3>
+            <p class="price">¥4,000</p>
+            <p data-i18n="priceOneText">One poster, flyer, banner, or social graphic with 2 revisions.</p>
+            <a href="#contact" data-i18n="priceCta">Request quote</a>
+          </article>
+          <article class="price-card featured">
+            <p class="badge" data-i18n="featuredBadge">Most popular</p>
+            <h3 data-i18n="priceTwoTitle">Brand Mini Kit</h3>
+            <p class="price">¥14,000</p>
+            <p data-i18n="priceTwoText">Logo direction, color palette, type pairing, and 5 brand-ready assets.</p>
+            <a href="#contact" data-i18n="priceCta">Request quote</a>
+          </article>
+          <article class="price-card">
+            <h3 data-i18n="priceThreeTitle">Monthly Design</h3>
+            <p class="price">¥33,000</p>
+            <p data-i18n="priceThreeText">Ongoing social and campaign design support for growing brands.</p>
+            <a href="#contact" data-i18n="priceCta">Request quote</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">Tell me what you are building. I will reply with next steps and an estimate.</h2>
+          <p data-i18n="contactText">
+            Available for projects in English and Japanese. For urgent work, include your deadline and required file formats.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:moristudio.jp@gmail.com">moristudio.jp@gmail.com</a>
+            <a href="tel:+819012345678">+81 90 1234 5678</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="mailto:moristudio.jp@gmail.com" method="post" enctype="text/plain">
+          <label>
+            <span data-i18n="formName">Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span data-i18n="formEmail">Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span data-i18n="formBudget">Budget range</span>
+            <select name="budget">
+              <option>¥1,000 - ¥10,000</option>
+              <option>¥10,000 - ¥30,000</option>
+              <option>¥30,000+</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="formMessage">Project details</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button primary" type="submit" data-i18n="formSubmit">Send inquiry</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Mori Studio</span>
+      <span data-i18n="footerText">Graphic design portfolio website</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
